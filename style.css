@@ -1,0 +1,278 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e3e6e6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #131921;
+    color: white;
+    padding: 10px;
+}
+
+.border {
+    padding: 5px;
+    cursor: pointer;
+}
+
+.nav-logo img {
+    width: 100px;
+}
+
+.nav-loc {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+.nav-search {
+    display: flex;
+    flex-grow: 1;
+    margin: 0 10px;
+    max-width: 600px;
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    padding: 5px;
+    border: none;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+}
+
+.search-icon {
+    background-color: #febd69;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.sign-in, .nav-return, .cart {
+    font-size: 14px;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+}
+
+/* Panel */
+.panel {
+    display: flex;
+    align-items: center;
+    background-color: #232f3e;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.panel-all {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.panel-ops p {
+    display: inline;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.panel-deals {
+    margin-left: auto;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    background: url('hero-banner.jpg') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-msg {
+    background-color: white;
+    padding: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Shopping Section */
+.shopping {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.box:hover {
+    transform: scale(1.03);
+}
+
+.box-content h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.head-set {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.foot-panel2 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #232f3e;
+    color: white;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.foot-panel2 ul {
+    list-style: none;
+    margin: 10px;
+}
+
+.foot-panel2 ul li {
+    margin: 5px 0;
+}
+
+.foot-panel2 ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.foot-panel2 ul li a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #232f3e;
+    text-align: center;
+    padding: 20px;
+}
+
+.foot-panel3 img {
+    width: 100px;
+}
+
+.foot-panel4 {
+    background-color: #131a22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
+
+.foot-panel4 .pages a {
+    margin: 0 10px;
+    color: #ddd;
+    text-decoration: none;
+}
+
+.foot-panel4 .pages a:hover {
+    text-decoration: underline;
+}
+
+.hero-section {
+    position: relative;
+    text-align: center;
+    color: #111;
+    background-color: #e3e6e6;
+    padding-bottom: 20px;
+}
+
+.hero-banner img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.hero-msg {
+    background-color: white;
+    display: inline-block;
+    padding: 15px 25px;
+    margin-top: -50px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.shop-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #febd69;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shop-btn:hover {
+    background-color: #f3a847;
+}
+
+.hero-categories {
+    margin-top: 15px;
+}
+
+.hero-categories a {
+    margin: 0 10px;
+    padding: 8px 12px;
+    background-color: #232f3e;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.hero-categories a:hover {
+    background-color: #37475a;
+}
